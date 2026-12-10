@@ -1,6 +1,6 @@
 # Neurosymbolic Optical Character Recognition
 
-This is the official repository for the neurosymbolic OCR paper. The project combines neural OCR models with
+This is the official repository for the paper *"Neurosymbolic Optical Character Recognition"*. The project combines neural OCR models with
 symbolic constraints so predictions can be checked against document structure,
 such as arithmetic totals, date ordering, repeated handwritten names, or an
 allowed taxon-name vocabulary.
